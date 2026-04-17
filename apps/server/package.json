@@ -14,7 +14,7 @@
   },
   "dependencies": {
     "@eraser/shared": "workspace:*",
-    "fastify": "^4.28.1",
+    "fastify": "^5.8.5",
     "@fastify/cors": "^9.0.1"
   },
   "devDependencies": {
